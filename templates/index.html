@@ -24,7 +24,7 @@
             <th>Accion</th>
         </tr>
         {% for item in equipo %}
-        <tr> {$ if not item.devuelto and item.dias > 7 %}style="background-color: #ffcccc;"{% endif %}
+        <tr {% if not item.devuelto and item.dias >= 0 %}style="background-color: #ffcccc;"{% endif %}>
             <td>{{ item.nombre }}</td>
             <td>{{ item.responsable }}</td>
             <td>{{ item.fecha_entrega }}</td>

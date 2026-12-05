@@ -22,7 +22,7 @@ Aplicación web para llevar el control de equipo y material asignado a personas:
 
 1.- Clonar el repositorio y entrar a la carpeta. 
 2.- Crear y activar un entorno virtual: 'python -m venv venv'
-3.- Instalar las dependencias: 'pip install -r requeriment.txt'
+3.- Instalar las dependencias: 'pip install -r requirements.txt'
 4.- Ejecutar la app: 'python app.py'
 5.- Abrir 'http://127.0.0.1:5000' en el navegador.
 
@@ -30,6 +30,9 @@ La base de datos se crea sola la primera vez que se ejecuta.
 
 ## Capturas
 
+![Tabla con varios equipos](capturas/registro.png)
+![Equipo devuelte y entregado](capturas/resaltado.png)
+![Formulario y tablas](capturas/formulario.png)
 
 ## Qué aprendí
 

@@ -27,7 +27,7 @@ def inicio():
     conexion = conectar()
     equipo = conexion.execute(
         "SELECT *, "
-        "CASTE(julianday('now') - julianday(fecha_entrega) AS INTEGER) AS dias "
+        "CAST(julianday('now') - julianday(fecha_entrega) AS INTEGER) AS dias "
         "FROM equipo"
     ). fetchall()
     conexion.close()
